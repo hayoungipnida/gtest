@@ -1,0 +1,62 @@
+@charset "utf-8";
+
+*,*:after, *:before {box-sizing: border-box;}
+a {text-decoration: none; color: inherit;}
+
+header {text-align: center; }
+.logo {margin: 40px auto;}
+h2 {font: bold 30px "pretendard"; text-align: center;}
+
+#banner {width: 100%; background: #fff; position: relative;overflow: hidden;} 
+#banner ul {width: 300%; position: relative; left: 0;}
+#banner ul li {float: left;width: 33.33%;}
+#banner ul li img {width: 100%;}
+
+.ban1 {display: none;}
+
+#idc {width: 4.5rem; height: 1.5rem; position: absolute; bottom: 1.5rem; left: 50%; margin-left: -2.25rem;}
+#idc > div {float: left; opacity: 0.6;}
+#idc> div.idc_on {opacity: 1;}
+#idc div:nth-child(2) {margin: 0 0.75rem;}
+#idc div a {display: block; width: 1rem; height: 1rem; border-radius: 0.6rem; background: lightgray;}
+
+#bestseller > h2 {margin: 100px auto;}
+.product {width: 100%; display: flex; flex-wrap: wrap;  gap: 10%;}
+.product ul {width: 45%; margin-bottom: 3.5rem;}
+.product ul span {display: block; text-align: center; line-height: 1.5rem;}
+.product li img {width: 100%; margin-bottom: 2rem;}
+.no {color: darkolivegreen; font-weight: bold;}
+
+#button {margin: 50px 0 100px; text-align: center;}
+button {background: #fff; border: 1px solid darkolivegreen;  padding: 10px 40px; cursor: pointer;}
+button a {color: darkolivegreen;}
+
+#innisns {width: 100%; padding: 0 1%; margin-bottom: 100px; text-align: center;}
+#innisns h2 {text-align: center; width: 100%; margin-bottom: 50px;}
+#innisns ul { width: 90%; display: flex; flex-wrap: wrap; margin: 0 auto; padding: 0;}
+#innisns ul li {width: 50%; margin-bottom: 0.5%;}
+#innisns ul li img {width: 100%; display: block;}
+
+footer {width: 100%; height: 8rem; background: darkolivegreen; display: flex; justify-content: center; align-items: center;}
+footer ul {display: flex; flex-wrap: wrap; }
+footer ul li img {width: 100%;}
+
+@media screen and (min-width:740px) {
+    .ban1 {display: block;}
+    .ban2 {display: none;}
+
+    #idc {width: 15rem; height: 0.5rem; margin-left: -5rem;}
+    #idc div a {width: 3rem; border-radius: 0.6rem;}
+
+    .product {width: 100%; gap: 2%;}
+    .product ul {width: 30%; margin-bottom: 3.5rem;}
+
+    #innisns ul li {width: 33%;}
+}
+
+@media screen and (min-width:1200px) {
+    .product {width: 100%; gap: 2%;}
+    .product ul {width: 23%; margin-bottom: 3.5rem;}
+    
+    #innisns ul li {width: 25%;}
+}
